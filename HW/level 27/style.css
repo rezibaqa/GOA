@@ -1,0 +1,35 @@
+
+body{
+    background-color:#222;
+    color:white;
+    font-family:Arial;
+}
+header{
+    background-color:rgb(40,40,40);
+    padding:20px;
+    text-align:center;
+}
+a{
+    color:#00aaff;
+    margin:10px;
+    text-decoration:none;
+}
+a:hover{
+    color:red;
+}
+img{
+    width:300px;
+    border-radius:20px;
+}
+table{
+    border-collapse:collapse;
+    width:400px;
+}
+td,th{
+    border:2px solid white;
+    padding:10px;
+}
+footer{
+    margin-top:30px;
+    text-align:center;
+}

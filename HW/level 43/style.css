@@ -1,0 +1,38 @@
+.shadow{
+    animation: animation 2s infinite alternate ease-in-out;
+    height: 100px;
+    width: 100px;
+    border-radius:100px;
+    background-color:yellow;
+   position:absolute;
+   z-index:1;
+
+}
+div{
+
+    height: 100px;
+    width: 100px;
+    border-radius:100px;
+    background-color: rgba(255, 255, 255);
+    position:relative;
+    z-index:2;
+
+}
+
+body{
+    margin:0;
+    height:100vh;
+    background-color:rgba(98, 196, 183);
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    position:relative;
+}
+@keyframes animation {
+    from {
+        transform: translate(0, 0) scale(1);
+    }
+    to {
+        transform: translate(5px, 5px) scale(1.1);
+    }
+}

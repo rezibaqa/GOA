@@ -1,0 +1,13 @@
+.box {
+    width: 400px;
+    height: 300px;
+    background-image: url("image.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/*cover ფოტო მთლიანად ფარავს ელემენტს.თუ საჭიროა, ფოტოს ნაწილი შეიძლება მოიჭრას.
+contain ფოტო მთლიანად გამოჩნდება,მაგრამ შეიძლება ცარიელი ადგილი დარჩეს.
+background-repeat განსაზღვრავს,განმეორდეს თუ არა ფონი.
+no-repeat არ განმეორდება. repeat განმეორდება.*/

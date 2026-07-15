@@ -1,0 +1,21 @@
+<!--
+Content არის ელემენტის შიგთავსი.
+Padding არის დაშორება contentსა და borderს შორის.
+Border არის ელემენტის ჩარჩო.
+Margin არის დაშორება ელემენტებს შორის.
+Box model არის Content, Padding, Border და Marginის ერთობლიობა.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cont">
+    <div class="box"></div>
+    <div class="box"></div>
+</div>
+
+</body>
+</html>

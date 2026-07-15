@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>
+Single price grid component
+</title>
+</head>
+
+<body>
+    <style>
+    * {  
+    margin:0;
+    text-decoration: 0;
+    list-style-type: none;
+    box-sizing:border-box;
+}
+    body{
+        background-color:rgba(245, 245, 245, 0.712);
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+        font-family:Arial, Helvetica, sans-serif;
+        border-radius:15px;
+
+    }
+    .card{
+        width:550px;
+        border-radius:10px;
+        background-color:white;
+        box-shadow:0px 6px 10px black;
+        overflow:hidden;
+    }
+    .top{
+        background:white;
+        padding:20px;
+    
+    }
+    .top h1{
+        color: rgb(0, 38, 255);
+    }
+    .bot{
+        display:flex;
+        color:white
+    }
+    .left{
+        background:rgba(12, 160, 140, 0.911);
+        flex:1;
+        padding:20px
+    }
+    .left a{
+        display: block;
+    background-color: rgb(194, 222, 54);
+    color: white;
+    text-align: center;
+    padding: 14px 0;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 25px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    
+    }
+    .left a :hover{
+        background-color: rgb(56, 196, 43);
+    cursor: pointer;
+    }
+    .right{
+        padding:20px;
+        flex:1;
+        background-color: rgb(3, 136, 47);
+    }
+    .h2{color:green;
+    }
+
+    </style>
+    <div class="card">
+    <div class="top">
+    <h1>Join our community</h1>
+    <ul><li>gain access to our full library of tutorials among with expert code reviews.</li>
+    <li>perfect for any developers who are serious about honing their skills.</li></ul>
+    </div>
+    <div class="bot">
+    <div class="left">
+    <h1>Monthly subscription</h1>
+    <h2>$29</h2>
+    <p> Full access for less than $1 a day</p>
+    <p><a href="link">Sign Up</a></p>
+    </div>
+    <div class="right">
+    <h1>Why Us</h1>
+    <ul>
+        <li>tutorials by industry experts</li>
+        <li>peer and expert code interview</li>
+        <li>coding exercises</li>
+        <li>access to our github repos</li>
+        <li>community forum</li>
+        <li>flashcard decks</li>
+        <li>new videos every week</li>
+    </ul>
+    </div>
+    </div>
+    </div>
+</body>

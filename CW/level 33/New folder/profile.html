@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>
+Socialuri linkebi to
+</title>
+</head>
+
+<body>
+<div class="card">
+ <img src="assets/images/avatar-jessica.jpeg">
+ <h1>Ioane Kotrikadze</h1>
+ <p class="location">Sukonka,Tbilisi </p>
+<p class="description">"Front-end developed and avid reader."</p>
+<ul>
+<li><a href="link">Github</a></li>
+<li><a href="link">Frontend Mentor</a></li>
+<li><a href="link">Linkedin</a></li>
+<li><a href="link">Twitter</a></li>
+<li><a href="link">Instagram</a></li>
+</ul>
+</div>
+<style>
+* {   /* *=asterisk and applies everything below to the whole page*/
+    padding: 0;
+    margin:0;
+    text-decoration: 0;
+    list-style-type: none;
+    box-sizing:border-box;
+}
+body{
+    background-color:rgb(4, 12, 12);
+    place-content: center;
+    font-family: 'inter',sans-serif;
+    display:grid;
+    min-height:100vh;
+    place-content:center;}
+.card{
+background-color:rgb(54, 48, 48);
+color:white;
+padding:2rem;
+max-width: 400px;
+text-align:center;
+border-radius: 5px;;}
+.location{
+    color: greenyellow;
+    padding-bottom: 20px;
+    font-weight: 700;
+}
+.description{
+    margin-bottom:20px;
+}
+.card ul li:not(:last-child) {
+margin-bottom: 20px;
+}
+.card ul li{
+    display: block;
+    background-color:rgb(138, 138, 138) ;
+    font-weight:bold;
+    border-radius:5px;
+    padding: 10px;
+
+}
+.card ul li a{
+    color:white;
+    display:block;
+}
+.card ul li:hover{
+    background-color:cyan;
+    cursor:pointer;
+}
+
+</style>
+
+</body>
+</html>
